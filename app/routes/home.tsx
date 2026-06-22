@@ -1,13 +1,22 @@
-import type { Route } from "./+types/home";
-import { Welcome } from "../welcome/welcome";
+import "bootstrap/dist/css/bootstrap.min.css";
 
-export function meta({}: Route.MetaArgs) {
-  return [
-    { title: "New React Router App" },
-    { name: "description", content: "Welcome to React Router!" },
-  ];
+import PlayersList from "../components/playerList";
+
+function App() {
+  return (
+    <div>
+      <h1
+        style={{
+          textAlign: "center",
+          marginTop: "30px",
+        }}
+      >
+        Football Players Gallery 2026
+      </h1>
+
+      <PlayersList />
+    </div>
+  );
 }
 
-export default function Home() {
-  return <Welcome />;
-}
+export default App;
